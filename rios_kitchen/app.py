@@ -12,7 +12,7 @@ MENU = [
     {"id": 2, "name": "Military Chicken Meals", "category": "Meals", "price": 299, "desc": "A hearty meal with rice, curry and traditional sides.", "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=900"},
     {"id": 3, "name": "Country Chicken Curry", "category": "Curries", "price": 329, "desc": "Slow-cooked country chicken in a bold masala.", "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=900"},
     {"id": 4, "name": "Gongura Mutton", "category": "Curries", "price": 379, "desc": "Tender mutton cooked with tangy gongura leaves.", "image": "https://images.unsplash.com/photo-1545247181-516773cae754?w=900"},
-    {"id": 5, "name": "Chicken Biryani", "category": "Biryani", "price": 269, "desc": "Fragrant basmati rice layered with chicken and spices.", "image": ""image": ""image": "https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600""},
+    {"id": 5, "name": "Chicken Biryani", "category": "Biryani", "price": 269, "desc": "Fragrant basmati rice layered with chicken and spices.", "image": "https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600""},
     {"id": 6, "name": "Veg Meals", "category": "Meals", "price": 179, "desc": "A comforting Andhra vegetarian thali.", "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900"},
 ]
 
